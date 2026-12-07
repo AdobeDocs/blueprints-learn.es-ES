@@ -31,7 +31,7 @@ En los siguientes pasos creará la audiencia a la que desea dirigirse para la ca
 ![Generar etiqueta de audiencia establecida en Líneas activas con Apple](assets/build-an-audience-set-label.png)
 
 
-## Seleccionar dimensión de segmentación
+## Dimensión de segmentación de Select
 
 El siguiente paso es seleccionar **Targeting dimension** (es decir, qué tabla desea consultar). Siga estos pasos:
 
@@ -41,7 +41,7 @@ El siguiente paso es seleccionar **Targeting dimension** (es decir, qué tabla d
 
 2. En la ventana emergente, busque y seleccione la tabla denominada **dep-rel: Customer Line** y, a continuación, haga clic en el botón **Confirmar**.
 
-![Seleccione la tabla dep-rel: Customer Line y haga clic en Confirm](assets/build-an-audience-select-customer-line-table.png)
+![Select usa la tabla dep-rel: Customer Line y haz clic en Confirm](assets/build-an-audience-select-customer-line-table.png)
 
 >[!NOTE]
 >
@@ -93,7 +93,7 @@ Ahora es el momento de escribir la lógica de la audiencia utilizando los atribu
 
 1. Haga clic en el botón **Agregar condición** y seleccione el esquema **dep-rel:** **Product \[Lookup]** haciendo clic en el icono **>**
 
-   ![Seleccione el esquema dep-rel: [Consulta] del producto haciendo clic en el icono >](assets/build-an-audience-select-product-lookup-schema.png)
+   ![Select usa el esquema dep-rel: [Consulta] del producto al hacer clic en el icono >](assets/build-an-audience-select-product-lookup-schema.png)
 
 
 2. Busque el campo llamado **Make**, haga clic en los tres puntos y seleccione **Distribución de valores**
@@ -102,9 +102,9 @@ Ahora es el momento de escribir la lógica de la audiencia utilizando los atribu
 
 
 
-3. Tenga en cuenta los distintos valores. Solo desea `Apple` y, afortunadamente, no tiene 100 ortografías diferentes. Haga clic en el **campo Apple** para seleccionarlo y luego haga clic en el **botón Seleccionar atributo y valor** en la esquina superior derecha.
+3. Tenga en cuenta los distintos valores. Solo desea `Apple` y, afortunadamente, no tiene 100 ortografías diferentes. Haga clic en el **campo de Apple** para seleccionarlo y luego haga clic en el **botón de atributos y valores de Select** en la esquina superior derecha.
 
-   ![Valor de Apple seleccionado con el botón Seleccionar atributo y valor](assets/build-an-audience-select-apple-attribute-value.png)
+   ![Valor de Apple seleccionado con el atributo y el botón de valor de Select](assets/build-an-audience-select-apple-attribute-value.png)
 
    >[!NOTE]
    >
